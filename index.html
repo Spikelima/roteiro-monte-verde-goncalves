@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Roteiro Monte Verde & Gonçalves - Viagem Romântica</title>
+    <meta name="description" content="Painel interativo com roteiro completo para Monte Verde e Gonçalves, MG. Cabanas românticas, custos atualizados e itinerário detalhado para casais.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏔️</text></svg>">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <h1 class="header__title">🏔️ Roteiro Monte Verde & Gonçalves</h1>
+            <p class="header__subtitle">12 a 19 de setembro de 2025 • Casal</p>
+            <div class="header__highlight">
+                <span class="highlight-tag">❤️ Experiência romântica em cabanas aconchegantes</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Resumo Executivo -->
+    <section class="summary">
+        <div class="container">
+            <h2 class="section-title">Resumo da Viagem</h2>
+            <div class="summary__grid">
+                <div class="summary__card">
+                    <div class="summary__icon">📅</div>
+                    <h3>Duração</h3>
+                    <p>7 dias completos</p>
+                </div>
+                <div class="summary__card">
+                    <div class="summary__icon">💰</div>
+                    <h3>Custo Total</h3>
+                    <p>R$ 8.020 - R$ 12.290</p>
+                </div>
+                <div class="summary__card">
+                    <div class="summary__icon">🏔️</div>
+                    <h3>Destinos</h3>
+                    <p>Monte Verde & Gonçalves</p>
+                </div>
+                <div class="summary__card">
+                    <div class="summary__icon">🏡</div>
+                    <h3>Hospedagem</h3>
+                    <p>Cabanas Românticas</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Navegação por Abas -->
+    <main class="main">
+        <div class="container">
+            <nav class="tabs-nav">
+                <button class="tab-btn active" data-tab="visao-geral">
+                    <span class="tab-icon">🌟</span>
+                    Visão Geral
+                </button>
+                <button class="tab-btn" data-tab="itinerario">
+                    <span class="tab-icon">📋</span>
+                    Itinerário
+                </button>
+                <button class="tab-btn" data-tab="hospedagem">
+                    <span class="tab-icon">🏡</span>
+                    Cabanas
+                </button>
+                <button class="tab-btn" data-tab="custos">
+                    <span class="tab-icon">💰</span>
+                    Custos
+                </button>
+                <button class="tab-btn" data-tab="restaurantes">
+                    <span class="tab-icon">🍽️</span>
+                    Restaurantes
+                </button>
+                <button class="tab-btn" data-tab="atividades">
+                    <span class="tab-icon">⛰️</span>
+                    Atividades
+                </button>
+            </nav>
+
+            <!-- Aba Visão Geral -->
+            <div class="tab-content active" id="visao-geral">
+                <div class="overview">
+                    <div class="route-map">
+                        <h3>Rota da Viagem</h3>
+                        <div class="route-steps">
+                            <div class="step">
+                                <div class="step-icon">✈️</div>
+                                <div class="step-text">Salvador</div>
+                            </div>
+                            <div class="arrow">→</div>
+                            <div class="step">
+                                <div class="step-icon">🏙️</div>
+                                <div class="step-text">São Paulo</div>
+                            </div>
+                            <div class="arrow">→</div>
+                            <div class="step">
+                                <div class="step-icon">🏔️</div>
+                                <div class="step-text">Monte Verde</div>
+                            </div>
+                            <div class="arrow">→</div>
+                            <div class="step">
+                                <div class="step-icon">🏞️</div>
+                                <div class="step-text">Gonçalves</div>
+                            </div>
+                            <div class="arrow">→</div>
+                            <div class="step">
+                                <div class="step-icon">🏙️</div>
+                                <div class="step-text">São Paulo</div>
+                            </div>
+                            <div class="arrow">→</div>
+                            <div class="step">
+                                <div class="step-icon">✈️</div>
+                                <div class="step-text">Salvador</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="highlights">
+                        <h3>Destaques da Viagem</h3>
+                        <div class="highlight-grid">
+                            <div class="highlight-card romantic">
+                                <span class="highlight-icon">💕</span>
+                                <h4>Romântico</h4>
+                                <p>Cabanas aconchegantes com vista panorâmica, banheiras e lareiras para momentos especiais</p>
+                            </div>
+                            <div class="highlight-card nature">
+                                <span class="highlight-icon">🌿</span>
+                                <h4>Natureza</h4>
+                                <p>Trilhas, cachoeiras cristalinas e mirantes deslumbrantes da Serra da Mantiqueira</p>
+                            </div>
+                            <div class="highlight-card adventure">
+                                <span class="highlight-icon">⛰️</span>
+                                <h4>Aventura</h4>
+                                <p>Tirolesa radical, falcoaria, patinação no gelo e atividades ao ar livre emocionantes</p>
+                            </div>
+                            <div class="highlight-card gastronomy">
+                                <span class="highlight-icon">🍽️</span>
+                                <h4>Gastronomia</h4>
+                                <p>Fondues artesanais, cervejas especiais, culinária mineira e experiências gastronômicas únicas</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="quick-stats">
+                        <h3>Estatísticas da Viagem</h3>
+                        <div class="stats-grid">
+                            <div class="stat-item">
+                                <div class="stat-number">600</div>
+                                <div class="stat-label">km percorridos</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number">2</div>
+                                <div class="stat-label">cidades visitadas</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number">15+</div>
+                                <div class="stat-label">atividades disponíveis</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number">10+</div>
+                                <div class="stat-label">opções gastronômicas</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Aba Itinerário -->
+            <div class="tab-content" id="itinerario">
+                <div class="timeline">
+                    <h3>Cronograma Detalhado</h3>
+                    <div class="timeline-container" id="timeline-container">
+                        <!-- Conteúdo será gerado pelo JavaScript -->
+                    </div>
+                </div>
+            </div>
+
+            <!-- Aba Hospedagem -->
+            <div class="tab-content" id="hospedagem">
+                <div class="cabins">
+                    <h3>Cabanas Selecionadas</h3>
+                    <p class="section-description">
+                        Seleção especial de cabanas românticas e aconchegantes, com valores atualizados baseados em pesquisa de mercado.
+                    </p>
+                    <div class="cabins-container" id="cabins-container">
+                        <!-- Conteúdo será gerado pelo JavaScript -->
+                    </div>
+                </div>
+            </div>
+
+            <!-- Aba Custos -->
+            <div class="tab-content" id="custos">
+                <div class="costs">
+                    <h3>Análise Detalhada de Custos</h3>
+                    <p class="section-description">
+                        Estimativas precisas baseadas em pesquisa atual de preços para setembro de 2025.
+                    </p>
+
+                    <div class="cost-comparison">
+                        <div class="scenario-card">
+                            <h4>💚 Cenário Médio</h4>
+                            <div class="price">R$ 8.020</div>
+                            <p>Cabanas confortáveis, refeições equilibradas e atividades essenciais</p>
+                            <ul class="cost-breakdown">
+                                <li>Transporte: R$ 2.990</li>
+                                <li>Hospedagem: R$ 2.250</li>
+                                <li>Alimentação: R$ 1.680</li>
+                                <li>Atividades: R$ 1.100</li>
+                            </ul>
+                        </div>
+                        <div class="scenario-card luxury">
+                            <h4>✨ Cenário Luxo</h4>
+                            <div class="price">R$ 12.290</div>
+                            <p>Cabanas boutique, experiências gastronômicas exclusivas e conforto premium</p>
+                            <ul class="cost-breakdown">
+                                <li>Transporte: R$ 2.990</li>
+                                <li>Hospedagem: R$ 5.400</li>
+                                <li>Alimentação: R$ 2.800</li>
+                                <li>Atividades: R$ 1.100</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="cost-chart-container">
+                        <h4>Distribuição dos Custos (Cenário Médio)</h4>
+                        <canvas id="costChart"></canvas>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Aba Restaurantes -->
+            <div class="tab-content" id="restaurantes">
+                <div class="restaurants">
+                    <h3>Experiências Gastronômicas</h3>
+                    <p class="section-description">
+                        Seleção especial de restaurantes românticos, típicos e sofisticados nas duas cidades.
+                    </p>
+                    <div class="restaurants-container" id="restaurants-container">
+                        <!-- Conteúdo será gerado pelo JavaScript -->
+                    </div>
+                </div>
+            </div>
+
+            <!-- Aba Atividades -->
+            <div class="tab-content" id="atividades">
+                <div class="activities">
+                    <h3>Atividades & Passeios</h3>
+                    <p class="section-description">
+                        Experiências únicas para casais, desde aventuras emocionantes até momentos românticos na natureza.
+                    </p>
+                    <div class="filter-buttons">
+                        <button class="filter-btn active" data-filter="all">Todas</button>
+                        <button class="filter-btn" data-filter="romantic">💕 Românticas</button>
+                        <button class="filter-btn" data-filter="adventure">⛰️ Aventura</button>
+                        <button class="filter-btn" data-filter="nature">🌿 Natureza</button>
+                    </div>
+                    <div class="activities-container" id="activities-container">
+                        <!-- Conteúdo será gerado pelo JavaScript -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Call to Action -->
+    <section class="cta">
+        <div class="container">
+            <h3>Pronto para a Aventura?</h3>
+            <p>Reserve suas hospedagens e atividades com antecedência para garantir a melhor experiência!</p>
+            <div class="cta-buttons">
+                <button class="cta-btn primary" onclick="window.print()">📄 Imprimir Roteiro</button>
+                <button class="cta-btn secondary" onclick="window.location.href='#hospedagem'">🏡 Ver Cabanas</button>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Roteiro Monte Verde & Gonçalves. Planejamento de viagem personalizado.</p>
+            <p class="footer-note">
+                💡 <strong>Dica:</strong> Os valores podem variar. Consulte os estabelecimentos diretamente antes da reserva.
+            </p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
